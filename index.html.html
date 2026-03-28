@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>リスニング練習 - Track 14</title>
+    <!-- Sử dụng Tailwind CSS để làm đẹp giao diện -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Tùy chỉnh thanh cuộn cho đẹp hơn */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen p-4 md:p-8 font-sans text-gray-800">
+
+    <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-md border border-gray-200 overflow-hidden flex flex-col h-[90vh]">
+        
+        <!-- Header (Phần tiêu đề) -->
+        <div class="bg-indigo-600 p-5 text-white shadow-sm z-10">
+            <h1 class="text-xl md:text-2xl font-bold flex items-center gap-3">
+                <svg class="w-6 h-6 md:w-8 md:h-8 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path>
+                </svg>
+                リスニング練習 (Listening Practice)
+            </h1>
+            <p class="text-indigo-200 mt-1 text-sm md:text-base ml-9 md:ml-11">Track 14</p>
+        </div>
+
+        <!-- Audio Player Section (Trình phát nhạc) -->
+        <div class="p-5 border-b border-gray-200 bg-gray-50 z-10">
+            <audio controls class="w-full h-12 rounded-lg shadow-sm outline-none">
+                <!-- Đường dẫn tới file audio của bạn -->
+                <source src="14 Track 14.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ thẻ audio.
+            </audio>
+        </div>
+
+        <!-- Transcript Section (Nội dung hội thoại) -->
+        <div class="p-5 md:p-8 overflow-y-auto flex-grow bg-[#f8fafc]">
+            <h2 class="text-lg font-semibold mb-6 text-gray-700 border-b-2 border-indigo-100 pb-2 flex items-center gap-2">
+                <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                </svg>
+                スクリプト (Transcript)
+            </h2>
+            
+            <div class="space-y-5">
+                
+                <!-- Dòng 1 - Đại Dã (Ohno) -->
+                <div class="flex flex-col gap-1 w-full md:w-4/5">
+                    <span class="font-bold text-blue-600 text-xs md:text-sm ml-2">大野 (Ohno)</span>
+                    <p class="text-gray-800 bg-blue-100 p-3 md:p-4 rounded-2xl rounded-tl-none shadow-sm leading-relaxed">
+                        松井さん、卒業式が終わったら、すぐ引っ越しするんですか。
+                    </p>
+                </div>
+
+                <!-- Dòng 2 - Tùng Tỉnh (Matsui) -->
+                <div class="flex flex-col gap-1 items-end w-full md:w-4/5 ml-auto">
+                    <span class="font-bold text-emerald-600 text-xs md:text-sm mr-2">松井 (Matsui)</span>
+                    <p class="text-gray-800 bg-emerald-100 p-3 md:p-4 rounded-2xl rounded-tr-none shadow-sm leading-relaxed text-left">
+                        ううん、まだ何も片づけてないから、たぶん卒業式の次の週になると思う。
+                    </p>
+                </div>
+
+                <!-- Dòng 3 - Đại Dã (Ohno) -->
+                <div class="flex flex-col gap-1 w-full md:w-4/5">
+                    <span class="font-bold text-blue-600 text-xs md:text-sm ml-2">大野 (Ohno)</span>
+                    <p class="text-gray-800 bg-blue-100 p-3 md:p-4 rounded-2xl rounded-tl-none shadow-sm leading-relaxed">
+                        何か手伝えることがあったら、言ってくださいね。
+                    </p>
+                </div>
+
+                <!-- Dòng 4 - Tùng Tỉnh (Matsui) -->
+                <div class="flex flex-col gap-1 items-end w-full md:w-4/5 ml-auto">
+                    <span class="font-bold text-emerald-600 text-xs md:text-sm mr-2">松井 (Matsui)</span>
+                    <p class="text-gray-800 bg-emerald-100 p-3 md:p-4 rounded-2xl rounded-tr-none shadow-sm leading-relaxed text-left">
+                        うん。ありがとう。あ、そうだ。大野さん、洗濯機、いる？　会社の寮にコインランドリーがあるから、もういらないんだよね。
+                    </p>
+                </div>
+
+                <!-- Dòng 5 - Đại Dã (Ohno) -->
+                <div class="flex flex-col gap-1 w-full md:w-4/5">
+                    <span class="font-bold text-blue-600 text-xs md:text-sm ml-2">大野 (Ohno)</span>
+                    <p class="text-gray-800 bg-blue-100 p-3 md:p-4 rounded-2xl rounded-tl-none shadow-sm leading-relaxed">
+                        洗濯機ですか。あたし、半年ぐらい前に、新しいの買ったばかりなんですよ。
+                    </p>
+                </div>
+
+                <!-- Dòng 6 - Tùng Tỉnh (Matsui) -->
+                <div class="flex flex-col gap-1 items-end w-full md:w-4/5 ml-auto">
+                    <span class="font-bold text-emerald-600 text-xs md:text-sm mr-2">松井 (Matsui)</span>
+                    <p class="text-gray-800 bg-emerald-100 p-3 md:p-4 rounded-2xl rounded-tr-none shadow-sm leading-relaxed text-left">
+                        あっ、そうか。じゃ、いらないよね。
+                    </p>
+                </div>
+
+                <!-- Dòng 7 - Đại Dã (Ohno) -->
+                <div class="flex flex-col gap-1 w-full md:w-4/5">
+                    <span class="font-bold text-blue-600 text-xs md:text-sm ml-2">大野 (Ohno)</span>
+                    <p class="text-gray-800 bg-blue-100 p-3 md:p-4 rounded-2xl rounded-tl-none shadow-sm leading-relaxed">
+                        せっかくですけど。
+                    </p>
+                </div>
+
+                <!-- Dòng 8 - Tùng Tỉnh (Matsui) -->
+                <div class="flex flex-col gap-1 items-end w-full md:w-4/5 ml-auto">
+                    <span class="font-bold text-emerald-600 text-xs md:text-sm mr-2">松井 (Matsui)</span>
+                    <p class="text-gray-800 bg-emerald-100 p-3 md:p-4 rounded-2xl rounded-tr-none shadow-sm leading-relaxed text-left">
+                        そっか、じゃ、他の人に聞いてみるよ。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
